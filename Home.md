@@ -1,4 +1,4 @@
-![Image:jgit.png](jgit.png "Image:jgit.png")
+![Image:jgit.png](jgit.png "Image:/assets/images/jgit.png")
 
 JGit is a [BSD-3-Clause](http://www.eclipse.org/org/documents/edl-v10.php)
 licensed, lightweight, pure Java library implementing the

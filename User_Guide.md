@@ -146,7 +146,7 @@ This should give you a window with the revision graph plotted to the
 left and three columns containing the first line of the message, the
 author name, and the commit date.
 
-![Image:Jgit-glog.png](Jgit-glog.png "Image:Jgit-glog.png")
+![Image:Jgit-glog.png](Jgit-glog.png "Image:/assets/images/Jgit-glog.png")
 
 # Concepts
 
