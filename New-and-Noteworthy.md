@@ -1,4 +1,4 @@
-# New and Noteworthy
+## What's new ?
 
 | Release                       | Date       |
 |-------------------------------|------------|

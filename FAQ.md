@@ -1,5 +1,3 @@
-# FAQ
-
 ## Where can I find older releases of JGit?
 
 - It's recommended to use the latest released version of JGit
