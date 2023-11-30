@@ -8,8 +8,8 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "New_and_Noteworthy.md",
-      "User_Guide.md",
+      "New-and-Noteworthy.md",
+      "User-Guide.md",
       "FAQ.md"
     ]
   },

@@ -7,6 +7,6 @@ protocols, and core version control algorithms.
 
 ----
 
-- [New and Noteworthy](New_and_Noteworthy)
-- [User Guide](User_Guide)
+- [New and Noteworthy](New-and-Noteworthy)
+- [User Guide](User-Guide)
 - [FAQ](FAQ)

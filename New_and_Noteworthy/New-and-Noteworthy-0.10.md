@@ -42,7 +42,7 @@ package
 
 # User Guide
 
-The [User Guide](JGit/User_Guide "wikilink") has been enhanced.
+The [User Guide](User-Guide) has been enhanced.
 
 # Bugs Closed
 

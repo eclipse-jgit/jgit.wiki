@@ -1,6 +1,6 @@
 # User Guide
 
-JGit now has a [user guide](http://wiki.eclipse.org/JGit/User_Guide)
+JGit now has a [user guide](User-Guide)
 available on the Eclipse wiki.
 
 # Git Porcelain API Updates
