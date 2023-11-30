@@ -29,22 +29,30 @@ Assuming that you have the EGit git repository cloned and ready, build
 the jgit binary by running the jgit maven build (see [the Contributor
 Guide](EGit/Contributor_Guide#JGit "wikilink")):
 
-`~/src/jgit$ mvn clean install`
+```bash
+~/src/jgit$ mvn clean install
+```
 
 Find the jgit binary here (path relative to root of working tree of your
 clone of the jgit repository):
 
-`org.eclipse.jgit.pgm/target/jgit`
+```bash
+org.eclipse.jgit.pgm/target/jgit
+```
 
 Check your build by running the "version" command:
 
-`prompt$ ./jgit version`
-`jgit version 0.10.0-SNAPSHOT`
+```bash
+prompt$ ./jgit version
+jgit version 0.10.0-SNAPSHOT
+```
 
 If you want to use jgit frequently you may consider to ease running it
 via a symbolic link (usually goes under /usr/local/bin)
 
-`sudo ln -s /path/to/jgit /usr/local/bin/jgit`
+```bash
+sudo ln -s /path/to/jgit /usr/local/bin/jgit
+```
 
 ### Running the JGit CLI
 
@@ -53,30 +61,34 @@ via a symbolic link (usually goes under /usr/local/bin)
 When given the **-h** flag, commands provide a helpful message listing
 what flags they support.
 
-`prompt$ ./jgit version -h`
-`jgit version [--help (-h)]`
+```bash
+prompt$ ./jgit version -h
+jgit version [--help (-h)]
 
-` --help (-h) : display this help text`
+ --help (-h) : display this help text
+```
 
 Running **jgit** with no arguments lists the most commonly used
 commands.
 
-`prompt$ ./jgit`
-`jgit --git-dir GIT_DIR --help (-h) --show-stack-trace command [ARG ...]`
+```bash
+prompt$ ./jgit
+jgit --git-dir GIT_DIR --help (-h) --show-stack-trace command [ARG ...]
 
-`The most commonly used commands are:`
-` branch   List, create, or delete branches`
-` clone    Clone a repository into a new directory`
-` commit   Record changes to the repository`
-` daemon   Export repositories over `[`git://`](git://)
-` diff     Show diffs`
-` fetch    Update remote refs from another repository`
-` init     Create an empty git repository`
-` log      View commit history`
-` push     Update remote repository from local refs`
-` rm       Stop tracking a file`
-` tag      Create a tag`
-` version  Display the version of jgit`
+The most commonly used commands are:
+ branch   List, create, or delete branches
+ clone    Clone a repository into a new directory
+ commit   Record changes to the repository
+ daemon   Export repositories over `[`git://`](git://)
+ diff     Show diffs
+ fetch    Update remote refs from another repository
+ init     Create an empty git repository
+ log      View commit history
+ push     Update remote repository from local refs
+ rm       Stop tracking a file
+ tag      Create a tag
+ version  Display the version of jgit
+```
 
 The commands are modeled after their corresponding command in the git
 CLI. We will not cover all the commands here, but simply give some
@@ -85,7 +97,9 @@ examples.
 **jgit** also provides a number of debug and test commands, to list all
 the available commands run
 
-`prompt$ ./jgit debug-show-commands`
+```bash
+prompt$ ./jgit debug-show-commands
+```
 
 #### Inspecting the Repository
 
@@ -95,21 +109,24 @@ checked out. Using the branch commands -v flag, you get a small summary
 of branches, their revision, and the first line of the revision's commit
 message.
 
-`prompt$ ./jgit branch -v`
-`  master       4d4adfb Git Project import: don't hide but gray out existing projects`
-`* traceHistory 6b9fe04 [historyView] Add trace instrumentation`
+```bash
+prompt$ ./jgit branch -v
+  master       4d4adfb Git Project import: don't hide but gray out existing projects
+* traceHistory 6b9fe04 [historyView] Add trace instrumentation
+```
 
 The log command, like
 [git-log(1)](http://www.kernel.org/pub/software/scm/git/docs/git-log.html),
 shows the commit log. For example,
 
-`prompt$ ./jgit log --author Matthias --grep tycho master`
-`commit 482442b599abf75b63b397680aaff09c4e48c0ed`
-`Author: Matthias Sohn <matthias.sohn@sap.com>`
-`Date:   Fri Oct 08 10:58:52 2010 +0200`
+```bash
+prompt$ ./jgit log --author Matthias --grep tycho master
+commit 482442b599abf75b63b397680aaff09c4e48c0ed
+Author: Matthias Sohn <matthias.sohn@sap.com>
+Date:   Fri Oct 08 10:58:52 2010 +0200
 
-`    Update build to use tycho 0.10.0`
-`...`
+    Update build to use tycho 0.10.0
+```
 
 will show you all commits in the "master" branch, where the author name
 matches "Matthias" and the commit messages contains the word tycho. More
@@ -121,7 +138,9 @@ given.
 Finally, to show some of the graphical capabilities of JGit, we will end
 this small tour by launching the graphical log tool.
 
-`prompt$ ./jgit glog`
+```bash
+prompt$ ./jgit glog
+```
 
 This should give you a window with the revision graph plotted to the
 left and three columns containing the first line of the message, the
@@ -156,15 +175,15 @@ classes.
 
 There are four types of objects in the Git object model:
 
--   blob
-    -   is used to store file data
--   tree
-    -   can be thought of as a directory; it references other trees and
+- *blob*
+  - is used to store file data
+- *tree*
+  - can be thought of as a directory; it references other trees and
         blobs
--   commit
-    -   a commit points to a single tree
--   tag
-    -   marks a commit as special; generally used to mark specific
+- *commit*
+  - a commit points to a single tree
+- *tag*
+  - marks a commit as special; generally used to mark specific
         releases
 
 To resolve an object from a repository, simply pass in the right
@@ -179,14 +198,18 @@ identifier can be any valid Git object (blob, tree, commit, tag).
 
 For example, to query for the reference to head, you can simply call
 
-`Ref HEAD = repository.getRef("refs/heads/master");`
+``` java
+Ref HEAD = repository.getRef("refs/heads/master");`
+```
 
 ### RevWalk
 
 A **RevWalk** walks a commit graph and produces the matching commits in
 order.
 
-`RevWalk walk = new RevWalk(repository);`
+``` java
+RevWalk walk = new RevWalk(repository);
+```
 
 TODO talk about filters
 
@@ -196,8 +219,10 @@ A **RevCommit** represents a commit in the Git object model.
 
 To parse a commit, simply use a **RevWalk** instance:
 
-`RevWalk walk = new RevWalk(repository);`
-`RevCommit commit = walk.parseCommit(objectIdOfCommit);`
+``` java
+RevWalk walk = new RevWalk(repository);
+RevCommit commit = walk.parseCommit(objectIdOfCommit);
+```
 
 ### RevTag
 
@@ -205,8 +230,10 @@ A **RevTag** represents a tag in the Git object model.
 
 To parse a tag, simply use a **RevWalk** instance:
 
-`RevWalk walk = new RevWalk(repository);`
-`RevTag tag = walk.parseTag(objectIdOfTag);`
+``` java
+RevWalk walk = new RevWalk(repository);
+RevTag tag = walk.parseTag(objectIdOfTag);
+```
 
 ### RevTree
 
@@ -214,8 +241,10 @@ A **RevTree** represents a tree in the Git object model.
 
 To parse a tree, simply use a **RevWalk** instance:
 
-`RevWalk walk = new RevWalk(repository);`
-`RevTree tree = walk.parseTree(objectIdOfTree);`
+``` java
+RevWalk walk = new RevWalk(repository);
+RevTree tree = walk.parseTree(objectIdOfTree);
+```
 
 # Reference
 
@@ -232,59 +261,67 @@ Most users of JGit should start here.
 AddCommand allows you to add files to the index and has options
 available via its setter methods.
 
--   addFilepattern()
+- addFilepattern()
 
 Here's a quick example of how to add a set of files to the index using
 the porcelain API.
 
-`Git git = new Git(db);`
-`AddCommand add = git.add();`
-`add.addFilepattern("someDirectory").call();`
+``` java
+Git git = new Git(db);
+AddCommand add = git.add();
+add.addFilepattern("someDirectory").call();
+```
 
 ### CommitCommand (git-commit)
 
 CommitCommand allows you to perform commits and has options available
 via its setter methods.
 
--   setAuthor()
--   setCommitter()
--   setAll()
+- setAuthor()
+- setCommitter()
+- setAll()
 
 Here's a quick example of how to commit using the porcelain API.
 
-`Git git = new Git(db);`
-`CommitCommand commit = git.commit();`
-`commit.setMessage("initial commit").call();`
+``` java
+Git git = new Git(db);
+CommitCommand commit = git.commit();
+commit.setMessage("initial commit").call();
+```
 
 ### TagCommand (git-tag)
 
 TagCommand supports a variety of tagging options through its setter
 methods.
 
--   setName()
--   setMessage()
--   setTagger()
--   setObjectId()
--   setForceUpdate()
--   setSigned() - not supported yet, will throw exception
+- setName()
+- setMessage()
+- setTagger()
+- setObjectId()
+- setForceUpdate()
+- setSigned() - not supported yet, will throw exception
 
 Here's a quick example of how to tag a commit using the porcelain API.
 
-`Git git = new Git(db);`
-`RevCommit commit = git.commit().setMessage("initial commit").call();`
-`RevTag tag = git.tag().setName("tag").call();`
+``` java
+Git git = new Git(db);
+RevCommit commit = git.commit().setMessage("initial commit").call();
+RevTag tag = git.tag().setName("tag").call();
+```
 
 ### LogCommand (git-log)
 
 LogCommand allows you to easily walk a commit graph.
 
--   add(AnyObjectId start)
--   addRange(AnyObjectId since, AnyObjectId until)
+- add(AnyObjectId start)
+- addRange(AnyObjectId since, AnyObjectId until)
 
 Here's a quick example of how get some log messages.
 
-`Git git = new Git(db);`
-`Iterable`<RevCommit>` log = git.log().call();`
+``` java
+Git git = new Git(db);
+Iterable`<RevCommit>` log = git.log().call();
+```
 
 ### MergeCommand (git-merge)
 
@@ -297,58 +334,66 @@ JGit has Ant tasks for some common tasks contained in the
 
 To use these tasks:
 
-`   `<taskdef resource="org/eclipse/jgit/ant/ant-tasks.properties">
-`       `<classpath>
-`         `<pathelement location="path/to/org.eclipse.jgit.ant-VERSION.jar"/>
-`         `<pathelement location="path/to/org.eclipse.jgit-VERSION.jar"/>
-`         `<pathelement location="path/to/jsch-0.1.44-1.jar"/>
-`       `</classpath>
-`   `</taskdef>
+``` xml
+<taskdef resource="org/eclipse/jgit/ant/ant-tasks.properties">
+   <classpath>
+     <pathelement location="path/to/org.eclipse.jgit.ant-VERSION.jar"/>
+     <pathelement location="path/to/org.eclipse.jgit-VERSION.jar"/>
+     <pathelement location="path/to/jsch-0.1.44-1.jar"/>
+   </classpath>
+</taskdef>
+```
 
 This would then provide git-clone, git-init and git-checkout tasks.
 
 ### git-clone
 
-`   `<git-clone uri="http://egit.eclipse.org/jgit.git" />
+``` xml
+<git-clone uri="http://egit.eclipse.org/jgit.git" />
+```
 
 The following attributes are required:
 
--   uri: the uri to clone from
+- uri: the uri to clone from
 
 The following attributes are optional:
 
--   dest: the destination to clone to (defaults to use a human readable
+- dest: the destination to clone to (defaults to use a human readable
     directory name based on the last path component of the uri)
--   bare: true/false/yes/no to indicate if the cloned repository should
+- bare: true/false/yes/no to indicate if the cloned repository should
     be bare or not (defaults to false)
--   branch: the initial branch to check out when cloning the repository
+- branch: the initial branch to check out when cloning the repository
     (defaults to HEAD)
 
 ### git-init
 
-`   `<git-init />
+``` xml
+<git-init />
+```
 
 The following attributes are optional:
 
--   dest: the path where a git repository is initialized (defaults
+- dest: the path where a git repository is initialized (defaults
     $GIT_DIR or the current directory)
--   bare: true/false/yes/no to indicate if the repository should be bare
+- bare: true/false/yes/no to indicate if the repository should be bare
     or not (defaults to false)
 
 ### git-checkout
 
-`   `<git-checkout src="path/to/repo" branch="origin/experimental" />
+``` xml
+<git-checkout src="path/to/repo" branch="origin/experimental" />
+```
 
 The following attributes are required:
 
--   src: the path to the git repository
--   branch: the initial branch to checkout
+- src: the path to the git repository
+- branch: the initial branch to checkout
 
 The following attributes are optional:
 
--   createbranch: true/false/yes/no to indicate whether the branch
+- createbranch: true/false/yes/no to indicate whether the branch
     should be created if it does not already exist (defaults to false)
--   force: true/false/yes/no: if true/yes and the branch with the given
+- force: true/false/yes/no: if true/yes and the branch with the given
     name already exists, the start-point of an existing branch will be
     set to a new start-point; if false, the existing branch will not be
     changed (defaults to false)
@@ -361,14 +406,17 @@ TODO
 
 ## Finding children of a commit
 
-    PlotWalk revWalk = new PlotWalk(repo());
-    ObjectId rootId = (branch==null)?repo().resolve(HEAD):branch.getObjectId();
-    RevCommit root = revWalk.parseCommit(rootId);
-    revWalk.markStart(root);
-    PlotCommitList<PlotLane> plotCommitList = new PlotCommitList<PlotLane>();
-    plotCommitList.source(revWalk);
-    plotCommitList.fillTo(Integer.MAX_VALUE);
-    return revWalk;
+``` java
+PlotWalk revWalk = new PlotWalk(repo());
+ObjectId rootId = (branch==null)?repo().resolve(HEAD):branch.getObjectId();
+RevCommit root = revWalk.parseCommit(rootId);
+revWalk.markStart(root);
+
+PlotCommitList<PlotLane> plotCommitList = new PlotCommitList<PlotLane>();
+plotCommitList.source(revWalk);
+plotCommitList.fillTo(Integer.MAX_VALUE);
+return revWalk;
+```
 
 ## Snippet Collection
 
@@ -396,14 +444,16 @@ answer you, and will try to avoid looking back further in history. That
 reduces the size of the internal object map, and thus reduces overall
 memory usage.
 
-`RevWalk walk = new RevWalk(repository);`
-`ObjectId from = repository.resolve("refs/heads/master");`
-`ObjectId to = repository.resolve("refs/remotes/origin/master");`
+``` java
+RevWalk walk = new RevWalk(repository);
+ObjectId from = repository.resolve("refs/heads/master");
+ObjectId to = repository.resolve("refs/remotes/origin/master");
 
-`walk.markStart(walk.parseCommit(from));`
-`walk.markUninteresting(walk.parseCommit(to));`
+walk.markStart(walk.parseCommit(from));
+walk.markUninteresting(walk.parseCommit(to));
 
-`// ...`
+// ...
+```
 
 ### Discard the body of a commit
 
@@ -414,9 +464,11 @@ data is when you are only using the RevWalk to compute the merge base
 between branches, or to perform a task you would have used \`git
 rev-list\` with its default formatting for.
 
-`RevWalk walk = new RevWalk(repository);`
-`walk.setRetainBody(false);`
-`// ...`
+``` java
+RevWalk walk = new RevWalk(repository);
+walk.setRetainBody(false);
+// ...
+```
 
 If you do need the body, consider extracting the data you need and then
 calling dispose() on the RevCommit, assuming you only need the data once
@@ -427,16 +479,17 @@ because JGit uses a byte\[\] internally to store the message in UTF-8.
 Java String storage would be bigger using UTF-16, assuming the message
 is mostly US-ASCII data.
 
-`RevWalk walk = new RevWalk(repository);`
-`// more setup`
-`Set`<String>` authorEmails = new HashSet`<String>`();`
+``` java
+RevWalk walk = new RevWalk(repository);
+// more setup
+Set`<String>` authorEmails = new HashSet`<String>`();
 
-`for (RevCommit commit : walk) {`
-`   // extract the commit fields you need, for example:`
-`   authorEmails.add(commit.getAuthorIdent().getEmailAddress());`
-` `
-`   commit.dispose();`
-`}`
+for (RevCommit commit : walk) {
+   // extract the commit fields you need, for example:
+   authorEmails.add(commit.getAuthorIdent().getEmailAddress());
+   commit.dispose();
+}
+```
 
 ### Subclassing RevWalk and RevCommit
 
@@ -447,40 +500,39 @@ additional data as fields in your RevCommit subclass, so that you don't
 need to use an auxiliary HashMap to translate from RevCommit or ObjectId
 to your additional data fields.
 
-`public class ReviewedRevision extends RevCommit {`
+``` java
+public class ReviewedRevision extends RevCommit {
+   private final Date reviewDate;
 
-`   private final Date reviewDate;`
+   private ReviewedRevision(AnyObjectId id, Date reviewDate) {
+       super(id);
+       this.reviewDate = reviewDate;
+   }
 
-`   private ReviewedRevision(AnyObjectId id, Date reviewDate) {`
-`       super(id);`
-`       this.reviewDate = reviewDate;`
-`   }`
+   public List`<String>` getReviewedBy() {
+       return getFooterLines("Reviewed-by");`
+   }
 
-`   public List`<String>` getReviewedBy() {`
-`       return getFooterLines("Reviewed-by");`
-`   }`
+   public Date getReviewDate() {
+       return reviewDate;`
+   }`
 
-`   public Date getReviewDate() {`
-`       return reviewDate;`
-`   }`
+   public static class Walk extends RevWalk {
+       public Walk(Repository repo) {
+           super(repo);
+       }
 
-`   public static class Walk extends RevWalk {`
+       @Override
+       protected RevCommit createCommit(AnyObjectId id) {
+           return new ReviewedRevision(id, getReviewDate(id));
+       }
 
-`       public Walk(Repository repo) {`
-`           super(repo);`
-`       }`
-
-`       @Override`
-`       protected RevCommit createCommit(AnyObjectId id) {`
-`           return new ReviewedRevision(id, getReviewDate(id));`
-`       }`
-
-`       private Date getReviewDate(AnyObjectId id) {`
-`           // ...`
-`       }`
-
-`   }`
-`}`
+       private Date getReviewDate(AnyObjectId id) {
+           // ...
+       }
+   }
+}
+```
 
 ### Cleaning up after a revision walk
 
@@ -495,9 +547,11 @@ building a new one from scratch. So you need to balance the reclaiming
 of memory against the user's desire to perform fast updates of an
 existing repository view.
 
-`RevWalk walk = new RevWalk(repository);`
-`// ...`
-`for (RevCommit commit : walk) {`
-`   // ...`
-`}`
-`walk.dispose();`
+``` java
+RevWalk walk = new RevWalk(repository);
+// ...
+for (RevCommit commit : walk) {
+   // ...
+}
+walk.dispose();`
+```
