@@ -7,6 +7,7 @@ protocols, and core version control algorithms.
 
 ----
 
-- [New and Noteworthy](New-and-Noteworthy)
+- [Contributor Guide](https://github.com/eclipse-egit/egit/wiki/Contributor-Guide)
 - [User Guide](User-Guide)
+- [New and Noteworthy](New-and-Noteworthy)
 - [FAQ](FAQ)
