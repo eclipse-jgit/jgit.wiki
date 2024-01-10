@@ -55,20 +55,22 @@ to use this:
 
 Programmatically, one might do
 
-    String username = ...;
-    String password = ...;
-    Git newlyCloned = Git.cloneRepository()
-      .setDirectory(someDirectory)
-      .setURI(remoteURI)
-      .setTransportConfigCallback(transport -> {
-         if (transport instanceof TransportHttp) {
-           ((TransportHttp) transport).setPreemptiveBasicAuthentication(username, password);
-         }
-       })
-      .call();
-    // Do something with 'newlyCloned'
-    // Don't forget to close it eventually when you're done! (Could also use try-with-resource.)
-    newlyCloned.close();
+```
+String username = ...;
+String password = ...;
+Git newlyCloned = Git.cloneRepository()
+  .setDirectory(someDirectory)
+  .setURI(remoteURI)
+  .setTransportConfigCallback(transport -> {
+     if (transport instanceof TransportHttp) {
+       ((TransportHttp) transport).setPreemptiveBasicAuthentication(username, password);
+     }
+   })
+  .call();
+// Do something with 'newlyCloned'
+// Don't forget to close it eventually when you're done! (Could also use try-with-resource.)
+newlyCloned.close();
+```
 
 If the original URL results in a redirect to another host, the
 preemptive Basic authentication is *not* propagated.
@@ -111,12 +113,11 @@ signatures** only . S/MIME X.509 signatures are not handled yet.
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.11.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.11.0/).
 
 # Contributors
 
-The following 20 developers worked on this release:\n
+The following 20 developers worked on this release:
 
 Adithya Chakilam, Alina Djamankulova, Christian Halstrick, David
 Ostrovsky, Gal Paikin, Han-Wen Nienhuys, Jonathan Nieder, Jonathan Tan,

@@ -20,12 +20,11 @@
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.12.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.12.0/).
 
 # Contributors
 
-The following 10 developers worked on this release:\n
+The following 10 developers worked on this release:
 
 Adithya Chakilam, David Ostrovsky, Han-Wen Nienhuys, Ivan Frade, Kyle
 Zhao, Marco Miller, Marija Savtchouk, Matthias Sohn, Thomas Wolf,

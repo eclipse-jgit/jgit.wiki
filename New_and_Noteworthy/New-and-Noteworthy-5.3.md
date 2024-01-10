@@ -34,12 +34,11 @@
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.3.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.3.0/).
 
 # Contributors
 
-The following 19 developers worked on this release:\n
+The following 19 developers worked on this release:
 
 Andre Bossert, Christian Halstrick, Dave Borowitz, David Pursehouse,
 Gunnar Wagenknecht, Ivan Frade, Jackson Toeniskoetter, Jonathan Nieder,

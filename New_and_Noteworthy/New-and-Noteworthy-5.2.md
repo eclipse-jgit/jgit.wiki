@@ -69,12 +69,12 @@ implementation.
 
 ## Release Notes
 
-Find the complete list of new features and bug fixes in the [release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.2.0).
+Find the complete list of new features and bug fixes in the
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.2.0).
 
 # Contributors
 
-The following 18 developers worked on this release:\n
+The following 18 developers worked on this release:
 
 Christian Halstrick, Dave Borowitz, David Ostrovsky, David Pursehouse,
 Gunnar Wagenknecht, Han-Wen Nienhuys, Ivan Frade, Jonathan Nieder,

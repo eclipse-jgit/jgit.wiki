@@ -79,12 +79,11 @@ run gpg-agent with option `enable-putty-support`.
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.1/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.1/).
 
 # Contributors
 
-The following 20 developers worked on this release:\n
+The following 20 developers worked on this release:
 
 Alina Djamankulova, Andre Bossert, Antonio Barone, Darius Jokilehto,
 David Ostrovsky, Fabio Ponciroli, Han-Wen Nienhuys, Ivan Frade, Kaushik

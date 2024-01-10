@@ -12,10 +12,12 @@ PKCS#11-compliant HSMs via the `SunPKCS11` security provider.
 This can be configured in the SSH configuration file `~/.ssh/config` as
 follows:
 
-` Host git.acme.com`
-` Hostname ...`
-` User ...`
-` PKCS11Provider /absolute/path/to/pkcs11/shared/library`
+```
+Host git.acme.com
+Hostname ...
+User ...
+PKCS11Provider /absolute/path/to/pkcs11/shared/library
+```
 
 The "PKCS#11 shared library" is typically provided by the vendor of the
 HSM; it provides the standard PKCS#11 API to the device. If the path
@@ -25,14 +27,16 @@ HSMs may have multiple "slots" containing different tokens. JGit by
 default uses keys from the first slot/token. To select a different slot,
 use a config like
 
-` # At the very top of the file: tell OpenSSH to ignore this option, which it doesn't know`
-` IgnoreUnknown PKCS11SlotListIndex`
-` ...`
-` Host git.acme.com`
-` Hostname ...`
-` User ...`
-` PKCS11Provider /absolute/path/to/pkcs11/shared/library`
-` PKCS11SlotListIndex `<slot number>
+```
+# At the very top of the file: tell OpenSSH to ignore this option, which it doesn't know
+IgnoreUnknown PKCS11SlotListIndex
+...
+Host git.acme.com
+Hostname ...
+User ...
+PKCS11Provider /absolute/path/to/pkcs11/shared/library
+PKCS11SlotListIndex <slot number>
+```
 
 Note that this is the slot *index*, not the slot ID. The index is just a
 number, the first slot has index 0, the next 1, and so on.
@@ -52,12 +56,14 @@ converted to SSH format using
 Then use `IdentityFile`, plus `IdentitiesOnly` to specify that only the
 keys listed via `IdentityFile` shall be used:
 
-` Host git.acme.com`
-` Hostname ...`
-` User ...`
-` PKCS11Provider /absolute/path/to/pkcs11/shared/library`
-` IdentityFile ~/.ssh/my_hsm_key`
-` IdentitiesOnly yes`
+```
+Host git.acme.com
+Hostname ...
+User ...
+PKCS11Provider /absolute/path/to/pkcs11/shared/library
+IdentityFile ~/.ssh/my_hsm_key
+IdentitiesOnly yes
+```
 
 Note that there is no "`.pub`" file extension for the `IdentityFile`,
 and this file without the `.pub` suffix need not (and usually will not)
@@ -72,12 +78,11 @@ exist. But the corresponding `~/.ssh/my_hsm_key.pub` should exist!
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.7.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.7.0/).
 
 # Contributors
 
-The following 15 developers worked on this release:\n
+The following 15 developers worked on this release:
 
 Anna Papitto, Antoine Musso, David Ostrovsky, Haamed Gheibi, Han-Wen
 Nienhuys, Ivan Frade, Jonathan Tan, Jörg Kubitz, Luca Milanesio, Martin

@@ -40,12 +40,11 @@ so that different settings can be used for different servers.
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.0/).
 
 # Contributors
 
-The following 22 developers worked on this release:\n
+The following 22 developers worked on this release:
 
 Andre Bossert, Andrey Loskutov, Brandon Weeks, Carsten Hammer, Christian
 Halstrick, David Ostrovsky, David Pursehouse, Gunnar Wagenknecht,

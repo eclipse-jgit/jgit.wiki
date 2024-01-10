@@ -38,12 +38,11 @@ reftable](https://github.com/google/reftable)
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.6.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.6.0/).
 
 # Contributors
 
-The following 19 developers worked on this release:\n
+The following 19 developers worked on this release:
 
 Christian Halstrick, David Ostrovsky, David Pursehouse, Gunnar
 Wagenknecht, Han-Wen Nienhuys, Ivan Frade, John Tipper, Jonathan Nieder,

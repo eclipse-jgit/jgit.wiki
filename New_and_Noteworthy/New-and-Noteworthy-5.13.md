@@ -25,12 +25,11 @@ directory path, that directory is used (even if GNUPGHOME is also set).
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.13.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.13.0/).
 
 # Contributors
 
-The following 16 developers worked on this release:\n
+The following 16 developers worked on this release:
 
 Alina Djamankulova, Andrew Xian, Antonio Barone, Bruno Albuquerque,
 Demetr Starshov, Fabio Ponciroli, Han-Wen Nienhuys, Julian Ruppel,

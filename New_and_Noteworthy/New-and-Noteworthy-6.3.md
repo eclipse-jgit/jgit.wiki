@@ -16,12 +16,11 @@ history
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.3.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.3.0/).
 
 # Contributors
 
-The following 15 developers worked on this release:\n
+The following 15 developers worked on this release:
 
 Andrey Loskutov, David Ostrovsky, Dmitrii Filippov, Eric Steele, Han-Wen
 Nienhuys, Ivan Frade, Jonathan Nieder, Luca Milanesio, Matthias Sohn,

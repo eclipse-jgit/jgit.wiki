@@ -13,18 +13,15 @@
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.5.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/5.5.0/).
 
-Also the fixes from [JGit
-5.4.2](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.2)
-and [JGit
-5.4.3](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.3)
+Also the fixes from [JGit 5.4.2](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.2)
+and [JGit 5.4.3](https://projects.eclipse.org/projects/technology.jgit/releases/5.4.3)
 are included
 
 # Contributors
 
-The following 18 developers worked on this release:\n
+The following 18 developers worked on this release:
 
 Alex Spradlin, Anton Khodos, Dave Borowitz, David Ostrovsky, David
 Pursehouse, David Turner, Han-Wen Nienhuys, Ivan Frade, Jonathan Nieder,

@@ -11,12 +11,11 @@ options
 ## Other Changes
 
 The complete list of new features and bug fixes is available in the
-[release
-notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.4.0/).
+[release notes](https://projects.eclipse.org/projects/technology.jgit/releases/6.4.0/).
 
 # Contributors
 
-The following 18 developers worked on this release:\n
+The following 18 developers worked on this release:
 
 alerthak, Anna Papitto, David Ostrovsky, Dmitrii Filippov, Eryk
 Szymanski, Han-Wen Nienhuys, Ivan Frade, Jörg Kubitz, Josh Brown, Kyle

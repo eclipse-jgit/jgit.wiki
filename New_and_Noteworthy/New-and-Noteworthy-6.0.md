@@ -72,7 +72,7 @@ Agent forwarding is *not* supported. Use the `ProxyJump` directive in
 
 # Contributors
 
-The following 10 developers worked on this release:\n
+The following 10 developers worked on this release:
 
 Alex Blewitt, Alina Djamankulova, Han-Wen Nienhuys, Ivan Frade, Julian
 Ruppel, Kyle Zhao, Marco Miller, Matthias Sohn, Saša Živkov, Thomas Wolf
