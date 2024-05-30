@@ -13,6 +13,7 @@
 Find more information about JGit releases in the [project
 portal](https://projects.eclipse.org/projects/technology.jgit/governance)
 
+
 ### Retention Policy
 
 All released JGit versions available from the above mentioned p2 and
