@@ -15,4 +15,4 @@ The complete list of new features and bug fixes is available in the
 
 The following 16 developers worked on this release:
 
-Ivan Frade, Jacek Centkowski, jackdt@google.com, Kamil Musin, Kaushik Lingarkar, Laura Hamelin, Luca Milanesio, Martin Fick, Matthias Sohn, Nasser Grainawi, Piotr Szlazak, Sam Delmerico, Saril Sudhakaran, Thomas Wolf, Xeno Amess, Yash Chaturvedi
+Ivan Frade, Jacek Centkowski, Jackson Toeniskoetter, Kamil Musin, Kaushik Lingarkar, Laura Hamelin, Luca Milanesio, Martin Fick, Matthias Sohn, Nasser Grainawi, Piotr Szlazak, Sam Delmerico, Saril Sudhakaran, Thomas Wolf, Xeno Amess, Yash Chaturvedi
