@@ -2,7 +2,7 @@
 
 ## Features
 
-- implemented first part of support for git multi-pack indexes
+- Implemented first part of support for git multi-pack indexes
 - SystemReader: Add support for [XDG_CACHE_HOME](https://specifications.freedesktop.org/basedir-spec/latest/#basics)
 - TreeRevFilter: enable Bloom Filter usage with ChangedPathTreeFilter
 
