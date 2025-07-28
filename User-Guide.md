@@ -79,7 +79,7 @@ The most commonly used commands are:
  branch   List, create, or delete branches
  clone    Clone a repository into a new directory
  commit   Record changes to the repository
- daemon   Export repositories over `[`git://`](git://)
+ daemon   Export repositories over git://
  diff     Show diffs
  fetch    Update remote refs from another repository
  init     Create an empty git repository
@@ -189,7 +189,9 @@ There are four types of objects in the Git object model:
 To resolve an object from a repository, simply pass in the right
 revision string.
 
-`ObjectId head = repository.resolve("HEAD");`
+``` java
+ObjectId head = repository.resolve("HEAD");
+```
 
 ### Ref
 
@@ -199,7 +201,7 @@ identifier can be any valid Git object (blob, tree, commit, tag).
 For example, to query for the reference to head, you can simply call
 
 ``` java
-Ref HEAD = repository.getRef("refs/heads/master");`
+Ref HEAD = repository.getRef("refs/heads/master");
 ```
 
 ### RevWalk
@@ -320,7 +322,7 @@ Here's a quick example of how get some log messages.
 
 ``` java
 Git git = new Git(db);
-Iterable`<RevCommit>` log = git.log().call();
+Iterable<RevCommit> log = git.log().call();
 ```
 
 ### MergeCommand (git-merge)
@@ -461,8 +463,8 @@ There is a setRetainBody(false) method you can use to discard the body
 of a commit if you don't need the author, committer or message
 information during the traversal. Examples of when you don't need this
 data is when you are only using the RevWalk to compute the merge base
-between branches, or to perform a task you would have used \`git
-rev-list\` with its default formatting for.
+between branches, or to perform a task you would have used `git
+rev-list` with its default formatting for.
 
 ``` java
 RevWalk walk = new RevWalk(repository);
@@ -482,7 +484,7 @@ is mostly US-ASCII data.
 ``` java
 RevWalk walk = new RevWalk(repository);
 // more setup
-Set`<String>` authorEmails = new HashSet`<String>`();
+Set<String> authorEmails = new HashSet<String>();
 
 for (RevCommit commit : walk) {
    // extract the commit fields you need, for example:
@@ -509,13 +511,13 @@ public class ReviewedRevision extends RevCommit {
        this.reviewDate = reviewDate;
    }
 
-   public List`<String>` getReviewedBy() {
-       return getFooterLines("Reviewed-by");`
+   public List<String> getReviewedBy() {
+       return getFooterLines("Reviewed-by");
    }
 
    public Date getReviewDate() {
-       return reviewDate;`
-   }`
+       return reviewDate;
+   }
 
    public static class Walk extends RevWalk {
        public Walk(Repository repo) {
@@ -553,5 +555,5 @@ RevWalk walk = new RevWalk(repository);
 for (RevCommit commit : walk) {
    // ...
 }
-walk.dispose();`
+walk.dispose();
 ```
