@@ -17,4 +17,13 @@ The complete list of new features and bug fixes is available in the
 
 # Contributors
 
-The following  developers worked on this release:
+The following 9 developers worked on this release:
+Adithya Chakilam,
+David Ostrovsky,
+Federico Jeanne,
+Ivan Frade,
+Jason Krause,
+Luca Milanesio,
+Matthias Sohn,
+Nasser Grainawi,
+Thomas Dräbing
