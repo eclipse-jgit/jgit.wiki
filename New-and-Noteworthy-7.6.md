@@ -7,9 +7,8 @@
 - Support diff3 conflict style in merges
 - RebaseCommand: Honor the commit message cleanup configuration
 - [cli] Add options --pack-refs and --no-pack-refs to Gc command
-- [241](https://github.com/eclipse-jgit/jgit/issues/241)
-  - Add GarbageCollectCommand#setGcConfig
-  - GC: add flag to control whether gc should pack all refs
+- Add GarbageCollectCommand#setGcConfig
+- GC: add flag to control whether gc should pack all refs
 
 ## Other Changes
 
