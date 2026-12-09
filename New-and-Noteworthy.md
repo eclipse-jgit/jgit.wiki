@@ -2,6 +2,7 @@
 
 | Release                       | Date       |
 |-------------------------------|------------|
+| [8.0](New-and-Noteworthy-8.0) | 2026-12-09 |
 | [7.8](New-and-Noteworthy-7.8) | 2026-09-09 |
 | [7.7](New-and-Noteworthy-7.7) | 2026-06-10 |
 | [7.6](New-and-Noteworthy-7.6) | 2026-03-11 |
